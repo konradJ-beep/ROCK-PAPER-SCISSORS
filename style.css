@@ -1,0 +1,34 @@
+#{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+
+}
+.btn1{
+  background-color: rgb(134, 134, 255);
+  border: none;
+  border-radius: 16%;
+  cursor: pointer;
+  font-size: 40px;
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(236, 232, 255);
+}
+.btn2{
+  background-color: rgb(134, 134, 255);
+  border: none;
+  border-radius: 16%;
+  cursor: pointer;
+  font-size: 40px;
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(236, 232, 255);
+}
+.btn3{
+  background-color: rgb(134, 134, 255);
+  border: none;
+  border-radius: 16%;
+  cursor: pointer;
+  font-size: 40px;
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(236, 232, 255);
+}
